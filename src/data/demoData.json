@@ -1,0 +1,146 @@
+{
+  "label": "Demo data",
+  "defaultCenter": {
+    "name": "Delhi",
+    "lat": 28.6139,
+    "lng": 77.2090
+  },
+  "tenant": {
+    "id": "tenant-priya",
+    "name": "Priya Sharma",
+    "role": "Software trainee",
+    "budgetMonthly": 25000
+  },
+  "owner": {
+    "id": "owner-rajesh",
+    "name": "Rajesh Verma"
+  },
+  "riskFactors": [
+    {
+      "key": "flooding",
+      "label": "Flooding",
+      "description": "Waterlogging or monsoon drainage risk"
+    },
+    {
+      "key": "powerCuts",
+      "label": "Power cuts",
+      "description": "Frequency and duration of outages"
+    },
+    {
+      "key": "nightSafety",
+      "label": "Night safety",
+      "description": "Street lighting and late-evening comfort"
+    },
+    {
+      "key": "air",
+      "label": "Air",
+      "description": "Outdoor air quality and dust exposure"
+    },
+    {
+      "key": "noise",
+      "label": "Noise",
+      "description": "Traffic, market, or construction noise"
+    },
+    {
+      "key": "traffic",
+      "label": "Traffic",
+      "description": "Peak-hour road congestion nearby"
+    },
+    {
+      "key": "emergencyAccess",
+      "label": "Emergency access",
+      "description": "Ease of ambulance or fire-truck entry"
+    }
+  ],
+  "verificationItems": [
+    {
+      "key": "id",
+      "label": "Government ID"
+    },
+    {
+      "key": "incomeProof",
+      "label": "Income proof"
+    },
+    {
+      "key": "landlordReference",
+      "label": "Landlord reference"
+    }
+  ],
+  "homes": [
+    {
+      "id": "neem-vihar",
+      "name": "Neem Vihar Apartments",
+      "district": "East Delhi",
+      "bhk": "2BHK",
+      "rentMonthly": 18000,
+      "lat": 28.6279,
+      "lng": 77.2786,
+      "ownerId": "owner-rajesh",
+      "summary": "2BHK near Mayur Vihar Phase 1 with quick metro access.",
+      "risks": {
+        "flooding": 80,
+        "powerCuts": 45,
+        "nightSafety": 55,
+        "air": 75,
+        "noise": 60,
+        "traffic": 65,
+        "emergencyAccess": 30
+      },
+      "ownerQuestions": [
+        "Does water enter the ground-floor parking or lane during heavy monsoon rain?",
+        "Is there inverter or society DG backup for power cuts, and what does it cover?",
+        "Are the main lane streetlights working reliably after 9 PM?"
+      ]
+    },
+    {
+      "id": "gulmohar-residency",
+      "name": "Gulmohar Residency",
+      "district": "South Delhi",
+      "bhk": "2BHK",
+      "rentMonthly": 32000,
+      "lat": 28.5494,
+      "lng": 77.2001,
+      "ownerId": "owner-rajesh",
+      "summary": "2BHK in a leafy South Delhi pocket close to main arterial roads.",
+      "risks": {
+        "flooding": 30,
+        "powerCuts": 25,
+        "nightSafety": 30,
+        "air": 60,
+        "noise": 45,
+        "traffic": 70,
+        "emergencyAccess": 15
+      },
+      "ownerQuestions": [
+        "How long does peak-hour traffic take to clear onto the main road?",
+        "Are there any recurring maintenance charges beyond the ₹32,000 rent?",
+        "Are windows double-glazed or facing the inner courtyard?"
+      ]
+    },
+    {
+      "id": "peepal-heights",
+      "name": "Peepal Heights",
+      "district": "West Delhi",
+      "bhk": "2BHK",
+      "rentMonthly": 22000,
+      "lat": 28.6419,
+      "lng": 77.1200,
+      "ownerId": "owner-rajesh",
+      "summary": "2BHK in West Delhi with balanced commute and neighborhood shops.",
+      "risks": {
+        "flooding": 45,
+        "powerCuts": 60,
+        "nightSafety": 50,
+        "air": 70,
+        "noise": 55,
+        "traffic": 55,
+        "emergencyAccess": 35
+      },
+      "ownerQuestions": [
+        "How many hours of power backup does the flat have during summer outages?",
+        "Is there a dedicated guard or gate lock at night?",
+        "Can an ambulance or delivery van easily turn inside the lane?"
+      ]
+    }
+  ]
+}
